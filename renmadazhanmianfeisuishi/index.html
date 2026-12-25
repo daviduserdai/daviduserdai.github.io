@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人马大战免费_人马大战免费在线体验_人马大战免费版攻略</title>
+<meta name="description" content="人马大战免费提供即开即玩的战役玩法、英雄解析与免费攻略，含关卡技巧、阵容搭配与更新资讯，无需下载即可在浏览器中体验人马大战免费版。">
+<meta name="keywords" content="人马大战免费,人马大战免费在线,人马大战免费版,人马大战免费攻略">
+<meta name="theme-color" content="#1f2a44">
+<link rel="canonical" href="https://example.com/renma-dazhan-mianfei/">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-deep:#1b3b3d;
+  --brand-soft:#dff0ec;
+  --accent:#e07a3f;
+  --accent-soft:#fbe8db;
+  --ink:#1f2a44;
+  --ink-2:#4b5670;
+  --ink-3:#7c869d;
+  --line:#e1e6ef;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(27,59,61,.10);
+  --shadow-sm:0 2px 10px rgba(27,59,61,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1140px,92%);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--brand-deep)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;color:var(--ink);font-size:.9rem;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .18s ease,color .18s ease;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 120% at 85% 0%,#3f8c84 0%,var(--brand-deep) 55%,#152c2e 100%);
+  color:#eef6f4;padding:4.4rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(224,122,63,.28),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);color:#d8efeb;
+  padding:.28rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.06em;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.25;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd7ae}
+.hero p{color:#cbe2de;margin:0 0 1.6rem;font-size:1rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:11px;border:1px solid transparent;font-weight:600;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,122,63,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,122,63,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.32);color:#eaf5f3}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px solid rgba(255,255,255,.16);padding-top:1.1rem}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#a9c8c3}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:0 22px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.16);background:#12262a;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-art figcaption{font-size:.78rem;padding:.55rem .85rem;color:#9fc0bb;background:#0f2326}
+
+/* sections */
+.section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:1.9rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .55rem;color:var(--brand-deep);line-height:1.35}
+.section-head p{margin:0;color:var(--ink-2)}
+.tag-label{display:inline-block;color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.08em;margin-bottom:.4rem}
+
+/* feature cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow-sm);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfdcda}
+.card h3{margin:.7rem 0 .45rem;font-size:1.05rem;color:var(--ink)}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card-icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:1rem;
+}
+
+/* stage list + filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--ink-2);transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.stage-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+.stage{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.stage:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stage-img{position:relative}
+.stage-img img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.stage-badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(27,59,61,.86);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.stage-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.stage-body h3{margin:0;font-size:1.02rem}
+.stage-body p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.stage-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-3);margin-top:.3rem}
+.like-btn{
+  background:var(--accent-soft);border:1px solid #f3cdb3;color:#a8501b;border-radius:999px;
+  padding:.28rem .75rem;font-size:.82rem;font-weight:600;transition:all .18s ease;
+}
+.like-btn:hover{background:#f7dac4}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* guide / accordion */
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.accordion{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+.acc-item + .acc-item{border-top:1px solid var(--line)}
+.acc-btn{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:600;color:var(--ink);font-size:.96rem;
+}
+.acc-btn:hover{background:var(--brand-soft)}
+.acc-btn .arrow{color:var(--brand);font-weight:800;transition:transform .2s ease}
+.acc-item.open .acc-btn .arrow{transform:rotate(45deg)}
+.acc-panel{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.accordion .acc-item.open .acc-panel{max-height:340px}
+.acc-panel p{margin:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+.aside-box{
+  background:linear-gradient(160deg,#1b3b3d,#2f6f6b);color:#e6f2ef;border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.aside-box h3{margin:0 0 .7rem;color:#fff;font-size:1.1rem}
+.aside-box p{margin:0 0 .9rem;color:#c3deda;font-size:.92rem}
+.aside-box ul{margin:0;padding-left:1.1rem;color:#bfdbd7;font-size:.9rem}
+.aside-box li{margin-bottom:.35rem}
+.aside-box .btn-primary{margin-top:.6rem}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.news:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.news time{font-size:.8rem;color:var(--ink-3);letter-spacing:.03em}
+.news h3{margin:.55rem 0 .5rem;font-size:1.02rem;line-height:1.5}
+.news p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* cta band */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),#356f69 70%,#3f8c84);
+  border-radius:22px;padding:2.4rem;color:#eaf5f3;display:grid;grid-template-columns:1.2fr .8fr;
+  gap:1.8rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.7rem);color:#fff}
+.cta p{margin:0;color:#c6e0db;font-size:.95rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.1rem}
+.copy-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn-light{background:#fff;color:var(--brand-deep)}
+.btn-light:hover{background:#e9f4f2}
+
+/* footer */
+.site-footer{background:#12262a;color:#9fb8b4;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{margin:0 0 .7rem;color:#dff0ec;font-size:.95rem}
+.site-footer p{margin:0 0 .6rem;font-size:.88rem;line-height:1.8}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a:hover{color:#ffd7ae}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem}
+.legal{margin-top:.5rem;font-size:.78rem;color:#7f9894;line-height:1.75}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);transition:transform .3s ease;z-index:90;
+}
+.toast.show{transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 8px 22px rgba(47,111,107,.45);opacity:0;visibility:hidden;transition:all .25s ease;z-index:70;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{background:var(--brand-deep)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .guide-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.65rem .8rem}
+  .hero{padding:3rem 0 2.6rem}
+  .section{padding:2.6rem 0}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.15rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .cards,.stage-list,.news-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="人马大战免费 首页">
+      <span class="logo-mark" aria-hidden="true">马</span>
+      <span>人马大战免费</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#features">玩法亮点</a></li>
+        <li><a href="#stages">关卡体验</a></li>
+        <li><a href="#guide">攻略问答</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#join">加入体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">浏览器即开即玩 · 零下载</span>
+        <h1 id="heroTitle">人马大战免费，随时随地开启一场轻量<br><em>人马大战免费</em>战术对决</h1>
+        <p>人马大战免费把骑兵冲锋、长枪列阵与骑兵绕侧压缩进一场五分钟的对局里。打开网页就能匹配，免费体验完整关卡，边玩边看招式解析与阵容搭配，手机与电脑都能顺滑操作。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stages">挑选关卡开始</a>
+          <a class="btn btn-ghost" href="#guide">查看攻略问答</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>24 关</b><span>免费关卡随进度解锁</span></div>
+          <div><b>5 类兵种</b><span>骑兵、弓手、枪兵相生相克</span></div>
+          <div><b>0 元</b><span>核心玩法完全免费开放</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=900&q=70" alt="骑兵策马冲锋的剪影，对应人马大战免费中的骑兵突进玩法" loading="eager" width="900" height="675">
+        <figcaption>人马大战免费 · 骑兵突进场景示意</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">玩法亮点</span>
+        <h2 id="featuresTitle">为什么人马大战免费值得反复挑战</h2>
+        <p>人马大战免费并不依赖复杂的操作门槛，而是把注意力放在节奏与取舍上：什么时候冲锋，什么时候收拢阵型，什么时候用一次侧翼包抄改变整场对局的走向。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">冲</div>
+          <h3>冲锋节奏清晰</h3>
+          <p>人马大战免费把冲锋判定做了明显的视觉反馈，提速、撞阵、回气三段节奏一眼可读。新手第一次进入关卡，也能凭直觉判断该继续推进还是暂时后撤，不会因为看不见数值而频繁失误。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">阵</div>
+          <h3>阵型随取随用</h3>
+          <p>楔形阵、雁行阵与环形阵三套基础阵型内置于人马大战免费版，切换只需一次点击。阵型不仅影响伤害，还决定受击范围，学会在枪兵面前主动换阵，是许多老玩家反复练习的科目。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">免</div>
+          <h3>免费且即开即玩</h3>
+          <p>无需安装客户端，不用等待下载包解压，人马大战免费直接在浏览器中完成加载。同一台设备切换手机与平板时，进度会跟随账号同步，碎片时间也能完成一到两局完整对局。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">衡</div>
+          <h3>对局平衡克制</h3>
+          <p>在人马大战免费的兵种相克设定里，没有一种单位可以无脑压制全场。骑兵克弓手、枪兵克骑兵、弓手远距离消耗枪兵，理解这条循环，比盲目追求高阶卡牌更能稳定提高胜率。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stages" aria-labelledby="stagesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">关卡体验</span>
+        <h2 id="stagesTitle">人马大战免费关卡一览与难度筛选</h2>
+        <p>点击标签可按难度筛选关卡卡片，每张卡片都标注了推荐兵力与核心打法。喜欢哪一关，就点一下爱心，它会记录你当前的偏好。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按难度筛选关卡">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部关卡</button>
+        <button class="chip" data-filter="easy" aria-pressed="false">入门</button>
+        <button class="chip" data-filter="mid" aria-pressed="false">进阶</button>
+        <button class="chip" data-filter="hard" aria-pressed="false">高难</button>
+      </div>
+
+      <div class="stage-list" id="stageList">
+        <article class="stage" data-level="easy">
+          <div class="stage-img">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=640&q=70" alt="人马大战免费入门关卡中的开阔草原战场与轻骑队形" loading="lazy" width="640" height="360">
+            <span class="stage-badge">入门</span>
+          </div>
+          <div class="stage-body">
+            <h3>第 1 关 · 草原初阵</h3>
+            <p>只有弓手与轻骑两种单位，适合熟悉人马大战免费的基础移动与冲锋距离。推荐打法是让弓手先隔着中线消耗，再让轻骑绕到侧翼收尾。</p>
+            <div class="stage-meta">
+              <span>推荐兵力 120</span>
+              <button class="like-btn" data-likes="86" aria-pressed="false">♥ 喜欢 86</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="stage" data-level="easy">
+          <div class="stage-img">
+            <img src="https://images.unsplash.com/photo-1532386236358-a33d8a9434e3?auto=format&fit=crop&w=640&q=70" alt="人马大战免费关卡中晨雾里的骑兵队列，对应初阵演练场景" loading="lazy" width="640" height="360">
+            <span class="stage-badge">入门</span>
+          </div>
+          <div class="stage-body">
+            <h3>第 4 关 · 河谷渡口</h3>
+            <p>地形带来减速效果，骑兵冲过浅滩后冲锋值会降低。人马大战免费版在此关加入了明显的提示标记，留意脚下的水纹，别在渡口硬接敌方长枪。</p>
+            <div class="stage-meta">
+              <span>推荐兵力 180</span>
+              <button class="like-btn" data-likes="54" aria-pressed="false">♥ 喜欢 54</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="stage" data-level="mid">
+          <div class="stage-img">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="人马大战免费进阶关卡中的高山隘口战场，适合枪兵列阵防守" loading="lazy" width="640" height="360">
+            <span class="stage-badge">进阶</span>
+          </div>
+          <div class="stage-body">
+            <h3>第 9 关 · 隘口对峙</h3>
+            <p>道路狭窄，正面硬冲会被长枪阵列顶住。正确做法是先派少量骑兵佯攻牵制，主力绕后点掉敌方弓手，再回头合围。这一关是很多玩家的分水岭。</p>
+            <div class="stage-meta">
+              <span>推荐兵力 260</span>
+              <button class="like-btn" data-likes="132" aria-pressed="false">♥ 喜欢 132</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="stage" data-level="mid">
+          <div class="stage-img">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="人马大战免费进阶关卡中的林地丘陵地形，适合弓手远程压制" loading="lazy" width="640" height="360">
+            <span class="stage-badge">进阶</span>
+          </div>
+          <div class="stage-body">
+            <h3>第 13 关 · 林缘伏击</h3>
+            <p>树林会隐藏单位轮廓，人马大战免费的视野机制在这里第一次真正发挥作用。建议把弓手推进到林缘外一格，让骑兵在树影里待命，等对方先行暴露。</p>
+            <div class="stage-meta">
+              <span>推荐兵力 300</span>
+              <button class="like-btn" data-likes="61" aria-pressed="false">♥ 喜欢 61</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="stage" data-level="hard">
+          <div class="stage-img">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=640&q=70" alt="人马大战免费高难关卡中黄昏雪原上的重骑兵阵线" loading="lazy" width="640" height="360">
+            <span class="stage-badge">高难</span>
+          </div>
+          <div class="stage-body">
+            <h3>第 18 关 · 雪原合围</h3>
+            <p>敌方两翼同时压上，雪地降低所有单位机动。人马大战免费版在此关要求玩家精准控时：过早冲锋会被交叉火力消耗，过晚则失去侧翼空间。</p>
+            <div class="stage-meta">
+              <span>推荐兵力 380</span>
+              <button class="like-btn" data-likes="97" aria-pressed="false">♥ 喜欢 97</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="stage" data-level="hard">
+          <div class="stage-img">
+            <img src="https://images.unsplash.com/photo-1511884642898-4c92249e20b6?auto=format&fit=crop&w=640&q=70" alt="人马大战免费高难压轴关卡中的夜间城关与重装骑兵" loading="lazy" width="640" height="360">
+            <span class="stage-badge">高难</span>
+          </div>
+          <div class="stage-body">
+            <h3>第 24 关 · 铁门夜袭</h3>
+            <p>压轴关卡，敌方重骑配重枪，正面几乎没有突破空间。通关关键在于用弓手持续削弱重枪，再以一次满速冲锋打出破阵窗口。人马大战免费版的关卡推荐里，这一关的通关率最低。</p>
+            <div class="stage-meta">
+              <span>推荐兵力 450</span>
+              <button class="like-btn" data-likes="148" aria-pressed="false">♥ 喜欢 148</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有符合条件的关卡，换一个难度标签试试。</p>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">攻略问答</span>
+        <h2 id="guideTitle">人马大战免费常见问题与实战建议</h2>
+        <p>下面这些问题来自玩家反馈，结合人马大战免费的当前版本整理。点击标题即可展开回答。</p>
+      </div>
+
+      <div class="guide-grid">
+        <div class="accordion" id="accordion">
+          <div class="acc-item open">
+            <button class="acc-btn" aria-expanded="true">
+              <span>人马大战免费需要下载或登录吗？</span>
+              <span class="arrow" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>不需要下载，打开网页即可加载核心对局；登录只是为了保存关卡进度和兵种解锁，游客模式同样可以体验前六关。如果你想让手机与电脑共用进度，再用邮箱或扫码绑定即可。</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">
+              <span>新手先练哪一类兵种比较稳妥？</span>
+              <span class="arrow" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>建议先把轻骑与弓手的配合练熟。轻骑负责切后排，弓手负责稳定输出，这套组合在人马大战免费的前十关都够用，也能帮你建立对冲锋距离与站位的基本判断。</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">
+              <span>为什么我的冲锋经常被打断？</span>
+              <span class="arrow" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>多数情况是被长枪阵列的迎击判定拦下，或者冲进了减速地形。人马大战免费版的冲锋值会在经过水地、泥地时下降，出发前看一眼脚下地形，往往比多练几次更有效。</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">
+              <span>高难关卡有没有通用思路？</span>
+              <span class="arrow" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>通用的三点是：不急于第一波交锋、先清敌方远程单位、保留至少一支满速骑兵做破阵窗口。第 18 关与第 24 关都吃这套逻辑，区别只在于雪地减速带来的时机推迟。</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">
+              <span>手机端操作体验如何？</span>
+              <span class="arrow" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>人马大战免费针对小屏做了触控适配，拖动部队与点选阵型都使用了大面积热区，横屏时视野更开阔。对局为单局制，中途退出会保留本局进度，不会丢失奖励。</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="aside-box" aria-label="实战启示">
+          <h3>三条被验证过的实战启示</h3>
+          <p>把复杂局面拆成几个可执行的小判断，就不会在人马大战免费的快节奏里手忙脚乱。</p>
+          <ul>
+            <li>先看地形再决定冲锋路线，减速区等于天然的阵线。</li>
+            <li>对方弓手存活时，你的骑兵永远不要直穿正面。</li>
+            <li>换阵的时机放在对方进入射程之前，而不是交锋之后。</li>
+          </ul>
+          <a class="btn btn-primary" href="#stages">回到关卡列表实践</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">更新资讯</span>
+        <h2 id="newsTitle">人马大战免费近期动态与版本解读</h2>
+        <p>记录人马大战免费版本调整、关卡平衡与玩家社群活动，帮助你在每次版本变化后快速找回手感。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-18">2026-12-18</time>
+          <h3>第 24 关重骑抗性微调，破阵窗口更清晰</h3>
+          <p>本次调整降低了重骑在连续受击后的抗性叠加速度，让人马大战免费压轴关的破阵窗口更容易被感知，通关策略从拼手速回到读节奏。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-12-10">2026-12-10</time>
+          <h3>新增「林缘视界」训练场，免费开放</h3>
+          <p>训练场专注练习树林视野与伏击时机，不消耗任何次数限制。人马大战免费的用户可以在训练场里反复试错，再进入正式关卡验证思路。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>移动端触控热区优化完成</h3>
+          <p>针对单手操作与横屏握持两种姿势，重做了触控热区分布，减少误触退阵的情况。多人反馈的问题在本次更新中一并处理结束。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-16">2026-11-16</time>
+          <h3>冬季主题战场上线，雪地减速规则统一</h3>
+          <p>冬季主题带来了新的视觉层次，同时把雪地减速、河滩减速与林地减速的判定接入了同一套提示系统，玩家可以更直观地比较地形代价。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">现在就开始你的一场人马大战免费对局</h2>
+          <p>把链接发给队友，一起从第 1 关重新练起；也可以直接跳到第 9 关，看看自己能不能一次守住隘口。玩法免费开放，进度自动保存。</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="#stages">立即挑选关卡</a>
+            <a class="btn btn-ghost" href="#features">先看玩法说明</a>
+          </div>
+        </div>
+        <div>
+          <p>把页面地址复制分享给好友，一起讨论第 18 关的控时思路。</p>
+          <div class="copy-actions">
+            <button class="btn btn-light" id="copyLink">复制本页链接</button>
+            <button class="btn btn-ghost" id="shareTip">分享提示</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>人马大战免费</h4>
+        <p>人马大战免费是一个以节奏与阵型为核心的浏览器战术体验站点，围绕关卡解析、兵种相克与阵容搭配提供持续更新的内容，帮助玩家在免费玩法里获得稳定的进步曲线。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#features">玩法亮点</a></li>
+          <li><a href="#stages">关卡体验</a></li>
+          <li><a href="#guide">攻略问答</a></li>
+          <li><a href="#news">更新资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#stages">人马大战免费关卡筛选</a></li>
+          <li><a href="#guide">人马大战免费版新手建议</a></li>
+          <li><a href="#news">人马大战免费更新解读</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 人马大战免费 · 页面内容持续更新</span>
+      <span>更新时间：2026/12/24</span>
+    </div>
+    <p class="legal">说明：本页为面向爱好者的内容介绍与体验指引页面，所有关卡数值、更新条目与玩家反馈均为站点整理内容，实际体验以页面内对局结果为准。</p>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    });
+  });
+
+  /* 导航高亮跟随滚动 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section, #top'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  function setActive(id){
+    links.forEach(function(l){
+      var on = l.getAttribute('href') === '#' + id;
+      l.classList.toggle('active', on);
+    });
+  }
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){ setActive(e.target.id); }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 关卡难度筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var stages = Array.prototype.slice.call(document.querySelectorAll('.stage'));
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      stages.forEach(function(st){
+        var match = (f === 'all' || st.getAttribute('data-level') === f);
+        st.style.display = match ? '' : 'none';
+        if (match) shown++;
+      });
+      emptyTip.hidden = shown > 0;
+    });
+  });
+
+  /* 点赞数字变化 + 状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.textContent = '♥ 喜欢 ' + (liked ? base + 1 : base);
+    });
+  });
+
+  /* FAQ 手风琴 */
+  document.querySelectorAll('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast 工具 */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，去分享给队友吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制，去分享给队友吧'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('分享提示：建议附上第 18 关控时思路，更容易找到同好');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "人马大战免费",
+  "url": "https://example.com/renma-dazhan-mianfei/",
+  "description": "人马大战免费提供即开即玩的战役玩法、英雄解析与免费攻略，含关卡技巧、阵容搭配与更新资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "人马大战免费"
+  },
+  "dateModified": "2026-12-24"
+}
+</script>
+</body>
+</html>
